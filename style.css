@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans";
+}
+html,body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: rgb(239, 239, 239);
+}
+main {
+  height: 100%;
+  width: 100%;
+  padding: 3vw 5vw;
+}
+#bento-grid {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-areas: 
+  "seven one one four"
+  "seven two three four" 
+  "eight two three four"
+  "eight six five five";
+  gap: 1.5vw;
+}
+#bento-grid > * {
+  border-radius: 08px;
+  padding: 1.5vw;
+  color: white;
+  display: grid;
+  gap: 1.5vw;
+  align-content: start;
+  justify-items: start;
+  text-align: start;
+  img {
+    width: 100%;
+  }
+  h2 {
+    font-size: 2.5vw;
+    line-height: 2.5vw;
+    font-weight: 600;
+  }
+  p {
+    font-size: 1.2vw;
+  }
+}
+#bento-grid h2 {
+  color: hsl(0, 0%, 7%);
+}
+#social-media-reviews {
+  background-color: hsl(256, 67%, 59%);
+  grid-area: one;
+  padding: 4vw 3vw;
+  justify-items: center;
+  text-align: center;
+  span {
+    color: hsl(39, 100%, 71%);
+  }
+  h1 {
+    font-weight: 500;
+    font-size: 5vw;
+    line-height: 5vw;
+  }
+  img {
+    width: 35%;
+  }
+}
+#social-media-icons {
+  background-color: rgb(255, 255, 255);
+  grid-area: two;
+  overflow: hidden;
+  img {
+    filter: drop-shadow(0 0 16px hsl(0 0% 0% / .25));
+    border-radius: 100vw;
+    width: 140%;
+  }
+}
+#social-media-schedule {
+  background-color: hsl(39, 100%, 71%);
+  grid-area: three;
+  overflow: clip;
+  img {
+    margin-bottom: -135px;
+  }
+}
+#social-media-calendar {
+  background-color: hsl(254, 88%, 90%);
+  grid-area: four;
+  padding: 2.5vw 1.5vw;
+  overflow: clip;
+  img {
+    width: 170%;
+  }
+  p {
+    color: black;
+    width: 70%;
+  }
+}
+#social-media-growth {
+  background-color: hsl(256, 67%, 59%);
+  grid-area: five;
+  gap: 0.5vw;
+  align-items: center;
+  h2 {
+    color: white;
+  }
+  @media (width > 960px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+#audience-growth {
+  background-color: white;
+  grid-area: six;
+  padding: 2.5vw 2vw;
+  gap: 2vw;
+  h2 {
+    font-size: 5vw;
+  }
+  p {
+    color: black;
+  }
+}
+#content-creation {
+  background-color: hsl(31, 66%, 93%);
+  grid-area: seven;
+  padding: 2.5vw;
+  align-content: center;
+  img {
+    width: 80%;
+  }
+  span {
+    color: hsl(256, 67%, 59%);
+  }
+}
+#ai-content {
+  background-color: hsl(39, 100%, 71%);
+  grid-area: eight;
+  h2 {
+    width: 70%;
+  }
+  
+}
+@media (max-width:600px) {
+  main {
+  height: 100%;
+  width: 100%;
+  padding: 3vh 2vh;
+}
+#bento-grid {
+  grid-template-areas: 
+  "one"
+  "two" 
+  "three"
+  "four"
+  "five"
+  "six"
+  "seven"
+  "eight";
+  gap: 4vh;
+}
+#bento-grid > * {
+  padding: 2vh;
+  gap: 1.5vh;
+  img {
+    width: 100%;
+  }
+  h2 {
+    font-size: 3vh;
+    line-height: 3vh;
+    font-weight: 600;
+  }
+  p {
+    font-size: 2vh;
+  }
+}
+#social-media-reviews {
+  grid-area: one;
+  padding: 4vh;
+  justify-items: center;
+  text-align: center;
+  h1 {
+    font-size: 6vh;
+    line-height: 6vh;
+  }
+  img {
+    width: 65%;
+  }
+}
+#social-media-icons {
+  grid-area: two;
+  overflow: visible;
+  img {
+    width: 100%;
+  }
+}
+#social-media-schedule {
+  grid-area: three;
+  overflow: clip;
+  img {
+    width: 70%;
+    margin-bottom: -45px;
+  }
+}
+#social-media-calendar {
+  grid-area: four;
+  justify-items: center;
+  text-align: center;
+  padding: 3vh 2vh;
+  overflow: clip;
+  p {
+    width: 85%;
+  }
+}
+#social-media-growth {
+  grid-area: five;
+  justify-items: center;
+  text-align: center;
+  gap: 3vh;
+  align-items: center;
+  img {
+    width: 70%;
+  }
+  h2 {
+    width: 70%;
+  }
+}
+#audience-growth {
+  grid-area: six;
+  padding: 3vh;
+  gap: 2vh;
+  h2 {
+    font-size: 5vh;
+  }
+  img {
+    width: 70%;
+  }
+}
+#content-creation {
+  grid-area: seven;
+  padding: 2.5vh;
+  img {
+    width: 70%;
+  }
+}
+#ai-content {
+  grid-area: eight;
+  img {
+    width: 70%;
+  }
+  h2 {
+    width: 70%;
+  }
+}
+}
